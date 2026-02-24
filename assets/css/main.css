@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+ul {
+    list-style-type: none;
+}
+
+.ul_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    
+}
+a {
+    text-decoration-line: none;
+    color: black;
+}
+
+.ul_icon {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+.contenir {
+    /* background-color: red; */
+    margin: 22px 165px;
+    /* width: calc(100% - 330px); */
+    width: auto;
+
+}
+.drower{
+    display: none;
+}
+
+@media screen and (min-width: 0) and (max-width: 420px) {
+ .contenir{
+    margin: 10px 40px;
+   /* width:auto; */
+
+}
+.row{
+    display: flex;
+}
+.moon {
+    order:-1;
+}
+.drower{
+    order: 0;
+}
+
+.ul_icon {
+    display: none;
+}
+.ul_list{
+    display: none;
+}
+.drower{
+    display: flex;
+    /* margin-right: 30px; */
+}
+}
+
+@media screen and (min-width: 421px) and (max-width: 700px) {
+ .contenir{
+    margin: 13px 50px;
+   /* width:auto; */
+
+}
+
+.ul_icon {
+    display: flex;
+    gap:10px;
+}
+.ul_list{
+    display: none;
+}
+
+}
+
+@media screen and (min-width: 701px) and (max-width:1000px) {
+ .contenir{
+    margin: 13px 80px;
+   /* width:auto; */
+
+}
+
+.ul_icon {
+    /* display: flex; */
+    gap:10px;
+}
+.ul_list{
+    /* display: flex; */
+    gap: 30px;
+}
+
+}
+.Collection .row{
+    gap: 30px;
+    flex-wrap: wrap;
+        /* justify-content: space-between; */
+
+}
+
+.Collection .content{
+    /* display: flex; */
+   width: calc((100% - 90px) / 4);
+}
+.Collection .content img{
+    width: 100%;
+}
+
+@media screen and (min-width: 0px) and (max-width: 600px) {
+
+.Collection .content{
+   width: 100% ;
+}
+}
+
+@media screen and (min-width: 600px) and (max-width: 1100px) {
+
+.Collection .content{
+   width: calc((100% - 30px) / 2) ;
+   /* align-items: center; */
+}
+
+
+}
+
+@media screen and (min-width: 1101px) and (max-width: 1326px) {
+
+.Collection .content{
+   width: calc((100% - 60px) / 3) ;
+}
+/* .Collection .content img{
+    width: 100%;
+} */
+}
+
+.sellers .row {
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.sellers .sellers_heder {
+    margin: 80px 524.5px ;
+    text-align: center;
+    width: 100%;
+}
+.sellers .sellers_img {
+    border: #d2d2d6 solid 3px;
+    width: calc((100% - (3 * 30px)) / 4);
+    /* height: 100%; */
+}
+.sellers .sellers_img img {
+    width: 100%;
+    display: block;
+}
+
+
+.sellers .details{
+    margin: 24px 0;
+    text-align: start;
+    
+}
+.sellers p {
+    color: #807f86;
+}
+.sellers button {
+    align-items: end;
+    margin-top: 58px ;
+    padding: 15px 81.5px ;
+    width: 100%;
+}
+
+
+
+
+
+@media screen and (min-width: 0px) and (max-width:600px) {
+
+.sellers .sellers_img {
+        width: 100%;
+
+
+}
+.sellers button {
+    margin-top: 25px ;
+    padding: 8px 60px ;
+    width: 100%;
+}
+.sellers .sellers_img img {
+    width: 100%;
+    display: block;
+}
+.sellers .sellers_heder {
+    margin: auto ;
+    text-align: center;
+    width: 100%;
+}
+}
+
+@media screen and (min-width: 601px) and (max-width:1100px) {
+
+.sellers .sellers_img {
+   width: calc((100% - 30px) / 2) ;
+
+
+}
+.sellers button {
+    margin-top: 25px ;
+    padding: 8px 60px ;
+    width: 100%;
+}
+/* .sellers .sellers_img img {
+    width: 100%;
+    display: block;
+} */
+.sellers .sellers_heder {
+    margin: auto ;
+    text-align: center;
+    width: 100%;
+}
+}
+@media screen and (min-width: 1101px) and (max-width: 1326px) {
+
+.sellers .sellers_img {
+   width: calc((100% - 60px) / 3) ;
+
+
+}
+.sellers button {
+    margin-top: 25px ;
+    padding: 8px 60px ;
+    width: 100%;
+}
+/* .sellers .sellers_img img {
+    width: 100%;
+    display: block;
+} */
+.sellers .sellers_heder {
+    margin: auto ;
+    text-align: center;
+    width: 100%;
+}
+}
+
+
+
+ button:hover{
+    background-color: blue;
+}
+
+.sellers_img:hover{
+    border: solid black 3px;
+        cursor:pointer;
+
+}
+
+.sellers_img:hover button{
+    background-color: aqua;
+}
+
+.Collection .content .im1{
+ 
+flex-grow: 1;
+}
